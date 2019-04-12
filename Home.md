@@ -8,17 +8,17 @@ Hello there! This wiki contains the following contents:
 
 ## About Project
 
-- [Goals](Project/Goals)
-- [Philosophies](Project/Philosophies)
+- [Goals](Project__Goals)
+- [Philosophies](Project__Philosophies)
 
 ## Project Management
 
-- [Changelog](Project-Management/Changelog)
-- [Known Issues](Project-Management/Known-Issues)
-- [Issue Labels](Project-Management/Issue-Labels)
+- [Changelog](ProjectManagement__Changelog)
+- [Known Issues](Project-Management__KnownIssues)
+- [Issue Labels](Project-Management__IssueLabels)
 
 ## Contribution
 
-- [Basic Guide](Contribution/Basic-Guide)
-- [Code Style Guide](Contribution/Code-Style-Guide)
-- [Documentation Guide](Contribution/Documentation-Guide)
+- [Basic Guide](Contribution__BasicGuide)
+- [Code Style Guide](Contribution__CodeStyleGuide)
+- [Documentation Guide](Contribution__DocumentationGuide)
